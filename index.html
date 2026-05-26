@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelLux - Your Premium Travel Destination</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-spinner">
+            <div class="spinner"></div>
+            <p>TravelLux</p>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-globe"></i>
+                <span>TravelLux</span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#destinations" class="nav-link">Destinations</a>
+                <a href="#tours" class="nav-link">Tours</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#testimonials" class="nav-link">Reviews</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-extras">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-slider" id="heroSlider">
+            <div class="hero-slide" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%), url('https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1200&h=800&fit=crop') center/cover;">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-slide" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%), url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1200&h=800&fit=crop') center/cover;">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-slide" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%), url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1200&h=800&fit=crop') center/cover;">
+                <div class="hero-overlay"></div>
+            </div>
+        </div>
+
+        <div class="hero-content">
+            <h1 class="hero-title" data-aos="fade-up">Explore The World<br>With Confidence</h1>
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">Discover the most exclusive travel experiences curated just for you</p>
+            
+            <!-- Search Bar -->
+            <div class="search-bar" data-aos="fade-up" data-aos-delay="400">
+                <input type="text" placeholder="Where do you want to go?" id="searchInput">
+                <select id="destinationSelect">
+                    <option value="">Select Destination</option>
+                    <option value="dubai">Dubai</option>
+                    <option value="paris">Paris</option>
+                    <option value="maldives">Maldives</option>
+                    <option value="santorini">Santorini</option>
+                    <option value="bali">Bali</option>
+                    <option value="london">London</option>
+                </select>
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+
+            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="600">
+                <button class="btn btn-primary" id="bookNowBtn">Book Now</button>
+                <button class="btn btn-secondary" id="discoverBtn">Discover More</button>
+            </div>
+        </div>
+
+        <div class="hero-slider-controls">
+            <button class="slider-dot active" data-slide="0"></button>
+            <button class="slider-dot" data-slide="1"></button>
+            <button class="slider-dot" data-slide="2"></button>
+        </div>
+
+        <!-- Animated Airplane -->
+        <div class="airplane">
+            <i class="fas fa-plane"></i>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section class="destinations" id="destinations">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Popular Destinations</h2>
+            <p class="section-subtitle" data-aos="fade-up">Handpicked destinations for your next adventure</p>
+
+            <div class="destinations-grid" id="destinationsGrid">
+                <!-- Destination cards will be generated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Tour Packages Section -->
+    <section class="tours" id="tours">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Exclusive Tour Packages</h2>
+            <p class="section-subtitle" data-aos="fade-up">Choose from our carefully curated travel packages</p>
+
+            <div class="tours-grid" id="toursGrid">
+                <!-- Tour packages will be generated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <h2 class="section-title">About TravelLux</h2>
+                    <p>Experience world-class travel services with over 15 years of expertise in crafting unforgettable journeys. We believe travel is more than just visiting places; it's about creating memories that last a lifetime.</p>
+                    
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h3 class="counter" data-target="50000">0</h3>
+                            <p>Happy Clients</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="counter" data-target="125">0</h3>
+                            <p>Countries Covered</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="counter" data-target="8500">0</h3>
+                            <p>Successful Tours</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-image" data-aos="fade-left">
+                    <img src="https://images.unsplash.com/photo-1511379938547-c1f69b13d835?w=600&h=500&fit=crop" alt="About TravelLux">
+                    <div class="image-overlay"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Why Choose TravelLux</h2>
+            <p class="section-subtitle" data-aos="fade-up">We offer premium travel experiences with unmatched quality</p>
+
+            <div class="services-grid" id="servicesGrid">
+                <!-- Services will be generated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">What Our Clients Say</h2>
+            <p class="section-subtitle" data-aos="fade-up">Real experiences from real travelers</p>
+
+            <div class="testimonials-slider" id="testimonialsSlider">
+                <!-- Testimonials will be generated by JavaScript -->
+            </div>
+
+            <div class="testimonials-controls">
+                <button class="testimonials-prev" id="testimonialsPrev"><i class="fas fa-chevron-left"></i></button>
+                <button class="testimonials-next" id="testimonialsNext"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Travel Gallery</h2>
+            <p class="section-subtitle" data-aos="fade-up">Inspiring moments from our travelers</p>
+
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Gallery items will be generated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Get In Touch</h2>
+            <p class="section-subtitle" data-aos="fade-up">Have questions? We're here to help</p>
+
+            <div class="contact-content">
+                <div class="contact-form" data-aos="fade-right">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="">Select Destination</option>
+                                <option value="dubai">Dubai</option>
+                                <option value="paris">Paris</option>
+                                <option value="maldives">Maldives</option>
+                                <option value="santorini">Santorini</option>
+                                <option value="bali">Bali</option>
+                                <option value="london">London</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+
+                <div class="contact-info" data-aos="fade-left">
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>123 Travel Street, Dubai, UAE</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+971 4 123 4567</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@travellux.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>24/7 Support Available</p>
+                        </div>
+                    </div>
+
+                    <!-- Social Media -->
+                    <div class="social-links">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Google Maps Embed -->
+            <div class="map-container" data-aos="fade-up">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3613.2098076477373!2d55.27853!3d25.18499!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f43348c67be63%3A0x837e59b3ce8e0c66!2sDowntown%20Dubai!5e0!3m2!1sen!2sae!4v1234567890" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Modal -->
+    <div class="modal" id="bookingModal">
+        <div class="modal-content">
+            <span class="modal-close" id="modalClose">&times;</span>
+            <h2>Book Your Trip</h2>
+            <form id="bookingForm">
+                <div class="form-row">
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                </div>
+                <div class="form-row">
+                    <input type="date" required>
+                    <input type="date" required>
+                </div>
+                <select required>
+                    <option value="">Select Destination</option>
+                    <option value="dubai">Dubai</option>
+                    <option value="paris">Paris</option>
+                    <option value="maldives">Maldives</option>
+                    <option value="santorini">Santorini</option>
+                    <option value="bali">Bali</option>
+                    <option value="london">London</option>
+                </select>
+                <textarea placeholder="Special Requests" rows="4"></textarea>
+                <button type="submit" class="btn btn-primary">Confirm Booking</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/1234567890" class="whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About TravelLux</h4>
+                    <p>Your trusted partner in creating unforgettable travel experiences worldwide.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#tours">Tours</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Popular Destinations</h4>
+                    <ul>
+                        <li><a href="#">Dubai</a></li>
+                        <li><a href="#">Paris</a></li>
+                        <li><a href="#">Maldives</a></li>
+                        <li><a href="#">Bali</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for travel deals and updates</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 TravelLux. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
